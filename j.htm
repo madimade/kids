@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* Navbar */
+.navbar {
+    background: #f7cc18;
+    padding: 20px 0;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Hero */
+.hero {
+    background-image: url('hero-bg.png');
+    background-size: cover;
+    background-position: center;
+
+    padding: 70px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    width: 45%;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.hero-img img {
+    width: 100%;
+    max-width: 450px;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn.yellow {
+    background: #f7cc18;
+    color: white;
+}
+
+.btn.green {
+    background: #66c7b5;
+    color: white;
+}
+
+/* Admission */
+.admission {
+    padding: 80px 0;
+}
+
+.admission-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.admission-text {
+    width: 45%;
+}
+
+.admission-text h2 {
+    margin-bottom: 15px;
+}
+
+.admission-text p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.admission-img img {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Contact */
+.contact {
+    padding: 80px 0;
+}
+
+.contact-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contact-form {
+    width: 45%;
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #999;
+    padding: 10px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 80px;
+}
+
+.contact-img img {
+    width: 100%;
+    max-width: 350px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero-content,
+    .admission-content,
+    .contact-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text,
+    .admission-text,
+    .contact-form {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+}
+
+
+    </style>
+    <header class="navbar">
+    <div class="container nav-content">
+        <h2 class="logo">WE school for Kids</h2>
+        <nav>
+            <a href="f.htm">Home</a>
+            <a href="">About</a>
+            <a href="j.htm">Admission</a>
+            <a href="#">Why Us</a>
+            <a href="g.htm">Contact Us</a>
+        </nav>
+    </div>
+</header>
+    <section class="admission">
+    <div class="container admission-content">
+        <div class="admission-text">
+            <h2>Admission open</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation.
+            </p>
+            <button class="btn yellow">Read More</button>
+        </div>
+        <div class="admission-img">
+            <img src="./admission.png" alt="School bag">
+        </div>
+    </div>
+</section>
+    
+</body>
+</html>
